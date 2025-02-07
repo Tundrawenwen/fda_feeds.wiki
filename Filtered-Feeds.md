@@ -1,6 +1,6 @@
 # Filtered RSS Feeds
 
-**Last Updated:** 2025-02-07 12:34:59
+**Last Updated:** 2025-02-07 18:26:55
 
 ## Filtered Entries
 
@@ -118,6 +118,15 @@
 **Summary:** <p>Assaying both CTCs and ctDNA simultaneously offers a path to more accurate and early cancer detection and drug response monitoring.</p>
 
 **Matched Keywords:** CDx, ctDNA
+
+---
+
+### [Aiosyn Growing Team, Ramping up Sales of Breast Cancer Mitosis Detection Tool](https://www.360dx.com/cancer/aiosyn-growing-team-ramping-sales-breast-cancer-mitosis-detection-tool)
+**Published:** Fri, 07 Feb 2025 08:45:22 EST
+
+**Summary:** <p><span><span><span>The digital pathology software developer is raising funding that would help it to increase its head count and support its Aiosyn Mitosis Breast application.</span></span></span></p>
+
+**Matched Keywords:** digital pathology
 
 ---
 
