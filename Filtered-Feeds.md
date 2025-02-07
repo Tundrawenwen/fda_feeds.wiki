@@ -1,6 +1,6 @@
 # Filtered RSS Feeds
 
-**Last Updated:** 2025-02-06 18:27:16
+**Last Updated:** 2025-02-07 01:19:14
 
 ## Filtered Entries
 
@@ -109,6 +109,15 @@
 **Summary:** <p>Under the collaboration, the firms will make Myriad's Prolaris prostate cancer and MyRisk hereditary cancer tests available through Lumea's BxLink digital pathology platform.</p>
 
 **Matched Keywords:** digital pathology
+
+---
+
+### [Angle Looks to Dual CTC, ctDNA Analysis, Illumina Tie-up to Expand Cancer Dx, CDx Business](https://www.genomeweb.com/cancer/angle-looks-dual-ctc-ctdna-analysis-illumina-tie-expand-cancer-dx-cdx-business)
+**Published:** Thu, 06 Feb 2025 14:41:30 EST
+
+**Summary:** <p>Assaying both CTCs and ctDNA simultaneously offers a path to more accurate and early cancer detection and drug response monitoring.</p>
+
+**Matched Keywords:** CDx, ctDNA
 
 ---
 
