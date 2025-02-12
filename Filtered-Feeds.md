@@ -1,6 +1,6 @@
 # Filtered RSS Feeds
 
-**Last Updated:** 2025-02-11 18:26:07
+**Last Updated:** 2025-02-12 01:19:18
 
 ## Filtered Entries
 
@@ -125,6 +125,15 @@
 **Published:** Fri, 07 Feb 2025 08:45:22 EST
 
 **Summary:** <p><span><span><span>The digital pathology software developer is raising funding that would help it to increase its head count and support its Aiosyn Mitosis Breast application.</span></span></span></p>
+
+**Matched Keywords:** digital pathology
+
+---
+
+### [Roche, Abbott, Inflammatix, Paige, Others Gain 510(k) Clearances in January](https://www.360dx.com/regulatory-news-fda-approvals/roche-abbott-inflammatix-paige-others-gain-510k-clearances-january)
+**Published:** Tue, 11 Feb 2025 17:02:24 EST
+
+**Summary:** <p><span><span><span>The US Food and Drug Administration in January granted 510(k) marketing clearances for a 30-minute sepsis test, digital pathology software, and various infectious disease tests</span></span></span></p>
 
 **Matched Keywords:** digital pathology
 
