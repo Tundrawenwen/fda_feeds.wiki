@@ -1,6 +1,6 @@
 # Filtered RSS Feeds
 
-**Last Updated:** 2025-02-14 01:19:03
+**Last Updated:** 2025-02-14 06:25:30
 
 ## Filtered Entries
 
@@ -136,6 +136,15 @@
 **Summary:** <p><span><span><span>The US Food and Drug Administration in January granted 510(k) marketing clearances for a 30-minute sepsis test, digital pathology software, and various infectious disease tests</span></span></span></p>
 
 **Matched Keywords:** digital pathology
+
+---
+
+### [Perspective: Neurofilament Light as a Biomarker in Mouse Models to Advance Research in Neurological Disorders](https://www.genomeweb.com/neurological-psychological-disorders/perspective-neurofilament-light-biomarker-mouse-models-advance)
+**Published:** Fri, 14 Feb 2025 00:01:21 EST
+
+**Summary:** <p>The ability to measure NfL levels with high sensitivity in mouse models is transforming how researchers study neurological disorders, allowing for earlier and more precise insights into disease mechanisms and therapeutic responses.</p>
+
+**Matched Keywords:** NFL
 
 ---
 
