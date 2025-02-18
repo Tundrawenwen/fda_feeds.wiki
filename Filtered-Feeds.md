@@ -1,6 +1,6 @@
 # Filtered RSS Feeds
 
-**Last Updated:** 2025-02-18 12:35:06
+**Last Updated:** 2025-02-18 18:27:14
 
 ## Filtered Entries
 
@@ -145,6 +145,24 @@
 **Summary:** <p>The ability to measure NfL levels with high sensitivity in mouse models is transforming how researchers study neurological disorders, allowing for earlier and more precise insights into disease mechanisms and therapeutic responses.</p>
 
 **Matched Keywords:** NFL
+
+---
+
+### [Foundation Medicine, Sumitomo Pharma to Develop CDx for Acute Leukemia Treatment](https://www.genomeweb.com/cancer/foundation-medicine-sumitomo-pharma-develop-cdx-acute-leukemia-treatment)
+**Published:** Tue, 18 Feb 2025 10:03:43 EST
+
+**Summary:** <p><span><span><span>The companies will use the FoundationOne Heme platform to identify patients with acute leukemia who have a KMT2A rearrangement or NPM1 mutations.</span></span></span></p>
+
+**Matched Keywords:** CDx
+
+---
+
+### [Foundation Medicine, Sumitomo Pharma to Develop CDx for Acute Leukemia Treatment](https://www.360dx.com/cancer/foundation-medicine-sumitomo-pharma-develop-cdx-acute-leukemia-treatment)
+**Published:** Tue, 18 Feb 2025 10:03:43 EST
+
+**Summary:** <p><span><span><span>The companies will use the FoundationOne Heme platform to identify patients with acute leukemia who have a KMT2A rearrangement or NPM1 mutations.</span></span></span></p>
+
+**Matched Keywords:** CDx
 
 ---
 
