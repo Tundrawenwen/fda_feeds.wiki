@@ -1,6 +1,6 @@
 # Filtered RSS Feeds
 
-**Last Updated:** 2025-02-25 12:37:55
+**Last Updated:** 2025-02-25 18:30:17
 
 ## Filtered Entries
 
@@ -163,6 +163,24 @@
 **Summary:** <p><span><span><span>The companies will use the FoundationOne Heme platform to identify patients with acute leukemia who have a KMT2A rearrangement or NPM1 mutations.</span></span></span></p>
 
 **Matched Keywords:** CDx
+
+---
+
+### [Veracyte Eyes Dropping IVD/Pharma Subsidiary in Europe As Growth Concentrates Among Clinical LDTs](https://www.genomeweb.com/cancer/veracyte-eyes-dropping-ivdpharma-subsidiary-europe-growth-concentrates-among-clinical-ldts)
+**Published:** Tue, 25 Feb 2025 10:43:26 EST
+
+**Summary:** <p><span><span><span><span><span><span>Company officials lauded its core tests and shared news about launches planned for the upcoming year, including its minimal residual disease assay.</span></span></span></span></span></span></p>
+
+**Matched Keywords:** Veracyte
+
+---
+
+### [Veracyte Eyes Dropping IVD/Pharma Subsidiary in Europe As Growth Concentrates Among Clinical LDTs](https://www.360dx.com/cancer/veracyte-eyes-dropping-ivdpharma-subsidiary-europe-growth-concentrates-among-clinical-ldts)
+**Published:** Tue, 25 Feb 2025 10:43:26 EST
+
+**Summary:** <p><span><span><span><span><span><span>Company officials lauded its core tests and shared news about launches planned for the upcoming year, including its minimal residual disease assay.</span></span></span></span></span></span></p>
+
+**Matched Keywords:** Veracyte
 
 ---
 
