@@ -1,6 +1,6 @@
 # Filtered RSS Feeds
 
-**Last Updated:** 2025-02-28 12:36:08
+**Last Updated:** 2025-02-28 18:27:06
 
 ## Filtered Entries
 
@@ -181,6 +181,15 @@
 **Summary:** <p><span><span><span><span><span><span>Company officials lauded its core tests and shared news about launches planned for the upcoming year, including its minimal residual disease assay.</span></span></span></span></span></span></p>
 
 **Matched Keywords:** Veracyte
+
+---
+
+### [<a href="https://www.fiercebiotech.com/biotech/bridgebios-kras-focused-cancer-spinout-backs-spac-path-nasdaq" hreflang="en">BridgeBio's KRAS-focused cancer spinout backs SPAC as path to Nasdaq</a>](https://www.fiercebiotech.com/biotech/bridgebios-kras-focused-cancer-spinout-backs-spac-path-nasdaq)
+**Published:** Feb 28, 2025 9:02am
+
+**Summary:** For a while, special purpose acquisition companies were biotech’s hot ticket to the public markets. While interest in this path has died down in recent years, BridgeBio’s former cancer unit thinks it could work for them.
+
+**Matched Keywords:** KRAS
 
 ---
 
