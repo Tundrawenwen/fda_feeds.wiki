@@ -1,6 +1,6 @@
 # Filtered RSS Feeds
 
-**Last Updated:** 2025-03-04 12:38:43
+**Last Updated:** 2025-03-04 18:28:12
 
 ## Filtered Entries
 
@@ -190,6 +190,15 @@
 **Summary:** For a while, special purpose acquisition companies were biotech’s hot ticket to the public markets. While interest in this path has died down in recent years, BridgeBio’s former cancer unit thinks it could work for them.
 
 **Matched Keywords:** KRAS
+
+---
+
+### [Epredia Gains FDA 510(k) for Digital Pathology Imaging System](https://www.360dx.com/cancer/epredia-gains-fda-510k-digital-pathology-imaging-system)
+**Published:** Tue, 04 Mar 2025 09:48:32 EST
+
+**Summary:** <p><span><span><span>The firm's E1000 Dx Digital Pathology Solution consists of an automated scanner, whole-slide image viewer, and image management and viewing software.</span></span></span></p>
+
+**Matched Keywords:** digital pathology
 
 ---
 
