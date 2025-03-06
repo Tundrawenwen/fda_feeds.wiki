@@ -1,6 +1,6 @@
 # Filtered RSS Feeds
 
-**Last Updated:** 2025-03-05 18:30:51
+**Last Updated:** 2025-03-06 01:22:31
 
 ## Filtered Entries
 
@@ -199,6 +199,15 @@
 **Summary:** <p><span><span><span>The firm's E1000 Dx Digital Pathology Solution consists of an automated scanner, whole-slide image viewer, and image management and viewing software.</span></span></span></p>
 
 **Matched Keywords:** digital pathology
+
+---
+
+### [Foresight Diagnostics Launches Trial of MRD-Guided Treatment in Hodgkin Lymphoma](https://www.genomeweb.com/cancer/foresight-diagnostics-launches-trial-mrd-guided-treatment-hodgkin-lymphoma)
+**Published:** Wed, 05 Mar 2025 11:52:46 EST
+
+**Summary:** <p><span><span>Researchers are testing whether the Clarity ctDNA test can reliably identify patients who do just as well long term with less chemotherapy.  </span></span></p>
+
+**Matched Keywords:** ctDNA
 
 ---
 
