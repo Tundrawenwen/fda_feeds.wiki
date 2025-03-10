@@ -1,6 +1,6 @@
 # Filtered RSS Feeds
 
-**Last Updated:** 2025-03-10 12:39:07
+**Last Updated:** 2025-03-10 18:27:38
 
 ## Filtered Entries
 
@@ -208,6 +208,24 @@
 **Summary:** <p><span><span>Researchers are testing whether the Clarity ctDNA test can reliably identify patients who do just as well long term with less chemotherapy.  </span></span></p>
 
 **Matched Keywords:** ctDNA
+
+---
+
+### [Tethis, Sheba Medical Center Trying to Predict Rectal Cancer Relapse Earlier With CTCs, ctDNA](https://www.genomeweb.com/cancer/tethis-sheba-medical-center-trying-predict-rectal-cancer-relapse-earlier-ctcs-ctdna)
+**Published:** Mon, 10 Mar 2025 14:04:06 EDT
+
+**Summary:** <p><span><span>Sheba researchers will use Tethis' technology to prepare patients' blood samples for circulating tumor cells and circulating tumor DNA analysis.</span></span></p>
+
+**Matched Keywords:** ctDNA
+
+---
+
+### [Agilent Technologies Gains Expanded IVDR Certification for PD-L1 CDx](https://www.360dx.com/cancer/agilent-technologies-gains-expanded-ivdr-certification-pd-l1-cdx)
+**Published:** Mon, 10 Mar 2025 10:06:38 EDT
+
+**Summary:** <p><span><span><span>The test has been certified for use in the EU to help guide the treatment of early-stage non-small cell lung cancer and previously untreated advanced melanoma.</span></span></span></p>
+
+**Matched Keywords:** CDx, PD-L1
 
 ---
 
