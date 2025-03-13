@@ -1,6 +1,6 @@
 # Filtered RSS Feeds
 
-**Last Updated:** 2025-03-12 18:29:10
+**Last Updated:** 2025-03-13 01:23:36
 
 ## Filtered Entries
 
@@ -226,6 +226,15 @@
 **Summary:** <p><span><span><span>The test has been certified for use in the EU to help guide the treatment of early-stage non-small cell lung cancer and previously untreated advanced melanoma.</span></span></span></p>
 
 **Matched Keywords:** CDx, PD-L1
+
+---
+
+### [Roche, Abbott, Hologic, Cepheid, Others Gain 510(k) Clearances in February](https://www.360dx.com/regulatory-news-fda-approvals/roche-abbott-hologic-cepheid-others-gain-510k-clearances-february)
+**Published:** Wed, 12 Mar 2025 15:24:00 EDT
+
+**Summary:** <p><span><span><span>The US Food and Drug Administration granted last month clearances for a preeclampsia risk test, respiratory disease tests, and a digital pathology system, among others.</span></span></span></p>
+
+**Matched Keywords:** digital pathology
 
 ---
 
