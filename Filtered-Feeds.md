@@ -1,6 +1,6 @@
 # Filtered RSS Feeds
 
-**Last Updated:** 2025-03-18 01:23:58
+**Last Updated:** 2025-03-18 05:53:26
 
 ## Filtered Entries
 
@@ -235,6 +235,24 @@
 **Summary:** <p><span><span><span>The US Food and Drug Administration granted last month clearances for a preeclampsia risk test, respiratory disease tests, and a digital pathology system, among others.</span></span></span></p>
 
 **Matched Keywords:** digital pathology
+
+---
+
+### [Pharma, Dx Leaders Urge MRD Community to Focus on Clinical Utility as Use in Trials Grows](https://www.genomeweb.com/cancer/pharma-dx-leaders-urge-mrd-community-focus-clinical-utility-use-trials-grows)
+**Published:** Mon, 17 Mar 2025 15:22:17 EDT
+
+**Summary:** <p><span><span><span>A discussion at last week's Precision Medicine Tri-Con demonstrated that stakeholders are narrowing in on the challenges to realizing the promise of solid tumor MRD.</span></span></span></p>
+
+**Matched Keywords:** MRD
+
+---
+
+### [Pharma, Dx Leaders Urge MRD Community to Focus on Clinical Utility as Use in Trials Grows](https://www.360dx.com/cancer/pharma-dx-leaders-urge-mrd-community-focus-clinical-utility-use-trials-grows)
+**Published:** Mon, 17 Mar 2025 15:22:17 EDT
+
+**Summary:** <p><span><span><span>A discussion at last week's Precision Medicine Tri-Con demonstrated that stakeholders are narrowing in on the challenges to realizing the promise of solid tumor MRD.</span></span></span></p>
+
+**Matched Keywords:** MRD
 
 ---
 
