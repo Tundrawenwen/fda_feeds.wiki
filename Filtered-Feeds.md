@@ -1,6 +1,6 @@
 # Filtered RSS Feeds
 
-**Last Updated:** 2025-03-19 12:38:04
+**Last Updated:** 2025-03-19 18:28:58
 
 ## Filtered Entries
 
@@ -253,6 +253,24 @@
 **Summary:** <p><span><span><span>A discussion at last week's Precision Medicine Tri-Con demonstrated that stakeholders are narrowing in on the challenges to realizing the promise of solid tumor MRD.</span></span></span></p>
 
 **Matched Keywords:** MRD
+
+---
+
+### [Prosica Nabs $50M in Funding to Support Commercialization of Digital Pathology Software](https://www.360dx.com/cancer/prosica-nabs-50m-funding-support-commercialization-digital-pathology-software)
+**Published:** Wed, 19 Mar 2025 14:27:50 EDT
+
+**Summary:** <p><span><span><span>The firm said that the money will support work with OEM partners and the expanded development and integration of artificial intelligence-based tools. </span></span></span></p>
+
+**Matched Keywords:** digital pathology
+
+---
+
+### [Epredia Bolsters Cancer Testing Menu With High-Throughput Digital Pathology System](https://www.360dx.com/cancer/epredia-bolsters-cancer-testing-menu-high-throughput-digital-pathology-system)
+**Published:** Wed, 19 Mar 2025 09:40:30 EDT
+
+**Summary:** <p><span><span><span>The precision cancer business of PHC Holdings anticipates an increase in cancer cases and is expanding its digital pathology and immunohistochemistry instrument lineup.</span></span></span></p>
+
+**Matched Keywords:** digital pathology
 
 ---
 
