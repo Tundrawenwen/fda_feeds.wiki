@@ -1,6 +1,6 @@
 # Filtered RSS Feeds
 
-**Last Updated:** 2025-03-19 18:28:58
+**Last Updated:** 2025-03-20 01:22:10
 
 ## Filtered Entries
 
@@ -269,6 +269,15 @@
 **Published:** Wed, 19 Mar 2025 09:40:30 EDT
 
 **Summary:** <p><span><span><span>The precision cancer business of PHC Holdings anticipates an increase in cancer cases and is expanding its digital pathology and immunohistochemistry instrument lineup.</span></span></span></p>
+
+**Matched Keywords:** digital pathology
+
+---
+
+### [Gestalt, Primaa Partner on AI-Based Testing for Skin Cancer](https://www.360dx.com/cancer/gestalt-primaa-partner-ai-based-testing-skin-cancer)
+**Published:** Wed, 19 Mar 2025 14:38:15 EDT
+
+**Summary:** <p><span><span><span>The firms said that they will integrate Primaa's skin cancer testing algorithms with Gestalt's PathFlow digital pathology software platform.</span></span></span></p>
 
 **Matched Keywords:** digital pathology
 
