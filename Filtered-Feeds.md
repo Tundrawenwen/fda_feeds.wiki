@@ -1,6 +1,6 @@
 # Filtered RSS Feeds
 
-**Last Updated:** 2025-03-20 12:36:05
+**Last Updated:** 2025-03-20 18:27:14
 
 ## Filtered Entries
 
@@ -278,6 +278,42 @@
 **Published:** Wed, 19 Mar 2025 14:38:15 EDT
 
 **Summary:** <p><span><span><span>The firms said that they will integrate Primaa's skin cancer testing algorithms with Gestalt's PathFlow digital pathology software platform.</span></span></span></p>
+
+**Matched Keywords:** digital pathology
+
+---
+
+### [Craig-Hallum Initiates Coverage of Veracyte With Buy Rating, $45 Price Target](https://www.genomeweb.com/business-news/craig-hallum-initiates-coverage-veracyte-buy-rating-45-price-target)
+**Published:** Thu, 20 Mar 2025 10:44:48 EDT
+
+**Summary:** <p><span><span><span>The investment bank views the company as a promising target with a strong track record and prospects for expansion into new, under-penetrated markets.</span></span></span></p>
+
+**Matched Keywords:** Veracyte
+
+---
+
+### [Executive Q&A: NCCN Recommends ctDNA MRD Testing for Diffuse Large B-Cell Lymphoma](https://www.genomeweb.com/liquid-biopsy/executive-qa-nccn-recommends-ctdna-mrd-testing-diffuse-large-b-cell-lymphoma)
+**Published:** Thu, 20 Mar 2025 09:45:46 EDT
+
+**Summary:** <p>In this GenomeWeb Executive Q&amp;A, Foresight Diagnostics’ chief operating and compliance officer Sandra Close and chief business officer John Truesdell discuss the new guidelines, how they may change the treatment journey for diffuse large B-cell lymphoma patients, and Foresight's approach to establishing the clinical utility of its tests.</p>
+
+**Matched Keywords:** ctDNA, MRD
+
+---
+
+### [Craig-Hallum Initiates Coverage of Veracyte With Buy Rating, $45 Price Target](https://www.360dx.com/business-news/craig-hallum-initiates-coverage-veracyte-buy-rating-45-price-target)
+**Published:** Thu, 20 Mar 2025 10:44:48 EDT
+
+**Summary:** <p><span><span><span>The investment bank views the company as a promising target with a strong track record and prospects for expansion into new, under-penetrated markets.</span></span></span></p>
+
+**Matched Keywords:** Veracyte
+
+---
+
+### [Proscia Nabs $50M in Funding to Support Commercialization of Digital Pathology Software](https://www.360dx.com/cancer/proscia-nabs-50m-funding-support-commercialization-digital-pathology-software)
+**Published:** Wed, 19 Mar 2025 14:27:50 EDT
+
+**Summary:** <p><span><span><span>The firm said that the money will support work with OEM partners and the expanded development and integration of artificial intelligence-based tools. </span></span></span></p>
 
 **Matched Keywords:** digital pathology
 
