@@ -1,6 +1,6 @@
 # Filtered RSS Feeds
 
-**Last Updated:** 2025-03-31 12:38:37
+**Last Updated:** 2025-03-31 18:28:13
 
 ## Filtered Entries
 
@@ -316,6 +316,15 @@
 **Summary:** <p><span><span><span>The firm said that the money will support work with OEM partners and the expanded development and integration of artificial intelligence-based tools. </span></span></span></p>
 
 **Matched Keywords:** digital pathology
+
+---
+
+### [Siemens Healthineers Gains FDA 510(k) Clearance for Blood Clot Drug CDx](https://www.360dx.com/hematologycoagulation/siemens-healthineers-gains-fda-510k-clearance-blood-clot-drug-cdx)
+**Published:** Mon, 31 Mar 2025 09:51:33 EDT
+
+**Summary:** <p><span><span><span>The firm's Innovance Antithrombin assay is used to monitor antithrombin activity levels in hemophilia patients and aid dosing decisions for a routine prophylaxis.</span></span></span></p>
+
+**Matched Keywords:** CDx
 
 ---
 
