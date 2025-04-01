@@ -1,6 +1,6 @@
 # Filtered RSS Feeds
 
-**Last Updated:** 2025-03-31 18:28:13
+**Last Updated:** 2025-04-01 01:41:36
 
 ## Filtered Entries
 
@@ -325,6 +325,24 @@
 **Summary:** <p><span><span><span>The firm's Innovance Antithrombin assay is used to monitor antithrombin activity levels in hemophilia patients and aid dosing decisions for a routine prophylaxis.</span></span></span></p>
 
 **Matched Keywords:** CDx
+
+---
+
+### [New Data Promising for Veracyte on Path to Launch Whole-Genome Sequencing MRD Test](https://www.genomeweb.com/cancer/new-data-promising-veracyte-path-launch-whole-genome-sequencing-mrd-test)
+**Published:** Mon, 31 Mar 2025 15:34:18 EDT
+
+**Summary:** <p><span><span><span>The company welcomed favorable results last week from a study comparing its test to a narrower ddPCR-based approach in patients from an ongoing interventional trial.</span></span></span></p>
+
+**Matched Keywords:** Veracyte, MRD
+
+---
+
+### [New Data Promising for Veracyte on Path to Launch Whole-Genome Sequencing MRD Test](https://www.360dx.com/cancer/new-data-promising-veracyte-path-launch-whole-genome-sequencing-mrd-test)
+**Published:** Mon, 31 Mar 2025 15:34:18 EDT
+
+**Summary:** <p><span><span><span>The company welcomed favorable results last week from a study comparing its test to a narrower ddPCR-based approach in patients from an ongoing interventional trial.</span></span></span></p>
+
+**Matched Keywords:** Veracyte, MRD
 
 ---
 
