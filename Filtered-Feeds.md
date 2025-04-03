@@ -1,6 +1,6 @@
 # Filtered RSS Feeds
 
-**Last Updated:** 2025-04-03 12:38:06
+**Last Updated:** 2025-04-03 18:27:21
 
 ## Filtered Entries
 
@@ -343,6 +343,24 @@
 **Summary:** <p><span><span><span>The company welcomed favorable results last week from a study comparing its test to a narrower ddPCR-based approach in patients from an ongoing interventional trial.</span></span></span></p>
 
 **Matched Keywords:** Veracyte, MRD
+
+---
+
+### [Pillar Biosciences Receives CMS Coverage for Pan-Cancer CDx Assay](https://www.genomeweb.com/cancer/pillar-biosciences-receives-cms-coverage-pan-cancer-cdx-assay)
+**Published:** Thu, 03 Apr 2025 10:05:43 EDT
+
+**Summary:** <p><span><span><span>The firm's next-generation sequencing-based test detects single nucleotide variants, insertions, and deletions in 22 genes. </span></span></span></p>
+
+**Matched Keywords:** CDx
+
+---
+
+### [Pillar Biosciences Receives CMS Coverage for Pan-Cancer CDx Assay](https://www.360dx.com/cancer/pillar-biosciences-receives-cms-coverage-pan-cancer-cdx-assay)
+**Published:** Thu, 03 Apr 2025 10:05:43 EDT
+
+**Summary:** <p><span><span><span>The firm's next-generation sequencing-based test detects single nucleotide variants, insertions, and deletions in 22 genes. </span></span></span></p>
+
+**Matched Keywords:** CDx
 
 ---
 
