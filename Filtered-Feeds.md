@@ -1,6 +1,6 @@
 # Filtered RSS Feeds
 
-**Last Updated:** 2025-04-04 12:40:10
+**Last Updated:** 2025-04-04 18:28:05
 
 ## Filtered Entries
 
@@ -361,6 +361,15 @@
 **Summary:** <p><span><span><span>The firm's next-generation sequencing-based test detects single nucleotide variants, insertions, and deletions in 22 genes. </span></span></span></p>
 
 **Matched Keywords:** CDx
+
+---
+
+### [Proscia Using $50M Fundraise to Expand Staff, Bolster AI Tools Menu](https://www.360dx.com/diagnostics/proscia-using-50m-fundraise-expand-staff-bolster-ai-tools-menu)
+**Published:** Fri, 04 Apr 2025 09:31:15 EDT
+
+**Summary:** <p><span><span><span>The firm said that investors provided better-than-expected backing as the company anticipates growing use of its digital pathology platform in 2025.</span></span></span></p>
+
+**Matched Keywords:** digital pathology
 
 ---
 
