@@ -1,6 +1,6 @@
 # Filtered RSS Feeds
 
-**Last Updated:** 2025-04-10 12:43:12
+**Last Updated:** 2025-04-10 18:26:07
 
 ## Filtered Entries
 
@@ -368,6 +368,24 @@
 **Published:** Fri, 04 Apr 2025 09:31:15 EDT
 
 **Summary:** <p><span><span><span>The firm said that investors provided better-than-expected backing as the company anticipates growing use of its digital pathology platform in 2025.</span></span></span></p>
+
+**Matched Keywords:** digital pathology
+
+---
+
+### [Source BioScience Acquires Cambridge Clinical Laboratories](https://www.genomeweb.com/molecular-diagnostics/source-bioscience-acquires-cambridge-clinical-laboratories)
+**Published:** Thu, 10 Apr 2025 09:47:19 EDT
+
+**Summary:** <p><span><span>UK-based<strong> </strong>Source Bio said the deal will expand its existing molecular diagnostics, digital pathology, and clinical trial support service portfolio.</span></span></p>
+
+**Matched Keywords:** digital pathology
+
+---
+
+### [Source BioScience Acquires Cambridge Clinical Laboratories](https://www.360dx.com/molecular-diagnostics/source-bioscience-acquires-cambridge-clinical-laboratories)
+**Published:** Thu, 10 Apr 2025 09:47:19 EDT
+
+**Summary:** <p><span><span>UK-based<strong> </strong>Source Bio said the deal will expand its existing molecular diagnostics, digital pathology, and clinical trial support service portfolio.</span></span></p>
 
 **Matched Keywords:** digital pathology
 
